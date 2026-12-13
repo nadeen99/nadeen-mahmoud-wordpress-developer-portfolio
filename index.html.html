@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Nadeen Mahmoud Nasr El-Deen | WordPress & Front-End Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#F6F7F9; --panel:#FFFFFF; --ink:#101A2C; --muted:#586377; --line:#E1E5EC;
+  --accent:#2F4FD8; --accent-soft:#E8ECFC; --on-accent:#FFFFFF; --bar:#EDF0F5;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D1422; --panel:#141D31; --ink:#EEF2F9; --muted:#9BA8BF; --line:#25314B;
+    --accent:#8FA6FF; --accent-soft:#1C2850; --on-accent:#0D1422; --bar:#1B2640; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D1422; --panel:#141D31; --ink:#EEF2F9; --muted:#9BA8BF; --line:#25314B;
+  --accent:#8FA6FF; --accent-soft:#1C2850; --on-accent:#0D1422; --bar:#1B2640; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.page{max-width:1120px;margin:0 auto;padding:56px 28px 72px;display:grid;grid-template-columns:320px 1fr;gap:56px;align-items:start}
+aside{position:sticky;top:calc(32px + env(safe-area-inset-top,0px))}
+h1{font-size:2.6rem;line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:0}
+.role{margin:12px 0 0;font-size:1.1rem;font-weight:600;color:var(--accent)}
+.tagline{margin:16px 0 0;color:var(--muted)}
+.contact{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px}
+.contact a{text-decoration:none;display:flex;gap:12px;align-items:center;font-weight:500}
+.contact a:hover{color:var(--accent)}
+.contact svg{flex:none;width:18px;height:18px;stroke:var(--muted);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;font-size:.95rem;background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:10px 18px;cursor:pointer;text-decoration:none;margin-top:28px}
+.btn:hover{background:var(--accent);color:var(--on-accent)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.actions .btn{margin-top:0}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--accent-soft);color:var(--ink)}
+aside h2{margin:36px 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:var(--accent-soft);color:var(--accent);font-size:.85rem;font-weight:600;padding:4px 12px;border-radius:999px}
+.small{color:var(--muted);font-size:.95rem;margin:0}
+.small b{color:var(--ink);font-weight:600}
+h2{font-size:1.05rem;font-weight:700;letter-spacing:-.01em;margin:0 0 16px}
+main section+section{margin-top:56px}
+.about{font-size:1.2rem;line-height:1.7;max-width:36em;margin:0}
+.job{display:grid;grid-template-columns:130px 1fr;gap:4px 24px;padding:22px 0;border-top:1px solid var(--line)}
+.when{color:var(--muted);font-size:.9rem;font-weight:500;padding-top:2px}
+.job h3{margin:0;font-size:1.1rem;font-weight:700}
+.org{color:var(--accent);font-weight:600;font-size:.95rem}
+.job ul{margin:10px 0 0;padding-left:18px;color:var(--muted)}
+.job li+li{margin-top:4px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px}
+.search{flex:1;min-width:180px;font:inherit;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}
+.count{color:var(--muted);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{font:inherit;font-size:.85rem;font-weight:600;padding:4px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);max-height:640px;overflow-y:auto}
+.item{display:grid;grid-template-columns:40px 1fr auto;gap:4px 16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.tile{grid-row:1/span 2;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-weight:700;background:hsl(var(--h) 70% 55% / .16);color:hsl(var(--h) 65% 48%)}
+.item h3{margin:0;font-size:1rem;font-weight:700}
+.item h3 small{font-size:.8rem;font-weight:600;color:var(--accent);margin-inline-start:8px}
+.item p{grid-column:2;margin:0;color:var(--muted);font-size:.92rem}
+.go{grid-column:3;grid-row:1/span 2;font-weight:600;font-size:.9rem;text-decoration:none;color:var(--accent);white-space:nowrap;padding:6px 14px;border:1px solid var(--line);border-radius:8px}
+.go:hover{background:var(--accent-soft)}
+.empty{padding:24px 0;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.shot{background:var(--bar);padding:0 0 0;border-bottom:1px solid var(--line)}
+.dots{display:flex;gap:6px;padding:10px 12px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.screen{height:150px;margin:0 12px;background:var(--panel);border-radius:8px 8px 0 0;padding:14px;display:grid;gap:8px;align-content:start;overflow:hidden}
+.screen .nav{height:8px;width:40%;border-radius:4px;background:var(--line)}
+.screen .hero{height:44px;border-radius:6px;background:hsl(var(--h) 70% 55% / .85)}
+.screen .row{display:flex;gap:8px}
+.screen .row b{flex:1;height:30px;border-radius:5px;background:var(--line)}
+.shot img{display:block;width:100%;height:162px;object-fit:cover;object-position:top}
+.body{padding:20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.kind{color:var(--accent);font-size:.85rem;font-weight:600}
+.body h3{margin:0;font-size:1.1rem;font-weight:700}
+.body p{margin:0;color:var(--muted);font-size:.95rem}
+.visit{margin-top:auto;padding-top:12px;font-weight:600;font-size:.95rem;text-decoration:none;color:var(--accent)}
+.visit:hover{text-decoration:underline}
+.plist{margin:0;padding-left:18px;color:var(--muted)}
+.plist li+li{margin-top:8px}
+.plist b{color:var(--ink);font-weight:600}
+.plist a{color:var(--accent)}
+footer{grid-column:1/-1;border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-size:.9rem}
+@media (max-width:900px){
+  .page{grid-template-columns:1fr;gap:40px;padding:36px 20px 56px}
+  aside{position:static}
+}
+@media (max-width:620px){
+  h1{font-size:2.1rem}
+  .item{grid-template-columns:40px 1fr}
+  .go{grid-column:2;grid-row:auto;justify-self:start;margin-top:6px}
+  .job{grid-template-columns:1fr}
+}
+@media print{
+  :root{--bg:#fff;--panel:#fff;--ink:#000;--muted:#333;--line:#bbb;--accent:#000;--accent-soft:#eee}
+  .btn,.shot{display:none}
+  .page{display:block;padding:0}
+  aside{position:static;margin-bottom:24px}
+  .card,.job{break-inside:avoid}
+  .tools,.chips{display:none}
+  .list{max-height:none;overflow:visible}
+  .item{break-inside:avoid}
+  .visit{text-decoration:underline}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <aside>
+    <h1>Nadeen Mahmoud Nasr El-Deen</h1>
+    <p class="role">WordPress & Front-End Developer</p>
+    <p class="tagline">Websites &amp; online stores for companies and brands.</p>
+    <ul class="contact">
+      <li><a href="mailto:nadeenmahmoud681998@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>nadeenmahmoud681998@gmail.com</a></li>
+      <li><a href="tel:+201119537218"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+20 111 953 7218</a></li>
+      <li><a href="https://www.linkedin.com/in/nadeen-mahmoud-nasr-025844138/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a2.5 2.5 0 0 1 5 0v3"/></svg>LinkedIn</a></li>
+      <li><a href="#"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Cairo, Egypt</a></li>
+    </ul>
+    <div class="actions">
+      <a class="btn" href="https://wa.me/201119537218?text=Hi%20Nadeen%2C%20I%27d%20like%20to%20start%20a%20WordPress%20project." target="_blank" rel="noopener noreferrer">Start a project</a>
+      <button class="btn ghost" onclick="window.print()">Download as PDF</button>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="tags" id="skills"></div>
+    <p class="small" style="margin-top:12px"><b>Tools:</b> MySQL, Git</p>
+
+    <h2>Education</h2>
+    <p class="small"><b>BSc, Computer Science</b><br>Faculty of Science, Ain Shams University<br>Sep 2016 – Oct 2020<br>Overall: Very good · Graduation project: Excellent</p>
+
+    <h2>Certificates</h2>
+    <p class="small"><b>Front End Web Development Professional Track</b> (Nanodegree)<br>Egypt FWD &amp; Udacity Internship, Mar – Apr 2021</p>
+
+    <h2>Training</h2>
+    <p class="small">Web Development, ISCC (2018)<br>CCNA, Cisco Academy (2019)</p>
+  </aside>
+
+  <main>
+    <section>
+      <h2>About</h2>
+      <p class="about">WordPress and front-end developer building company websites, online stores, landing pages and e-learning platforms. I care about clean design, fast loading, and sites that clients can manage on their own after launch. I learn new tools quickly and trace problems to their root cause to find practical fixes under tight deadlines.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="when">Mar 2023 – Present</div>
+        <div><h3>Web Developer</h3><div class="org">Brand Shift Marketing Agency</div>
+          <ul><li>Responsible for the agency’s Web Development Division.</li><li>Built WordPress websites, online stores, landing pages and e-learning platforms for clients in Egypt, the UAE and Kuwait (see Selected work).</li><li>Maintain and update a portfolio of Egypt tourism websites, with major edits and SEO internal linking.</li></ul></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected work</h2>
+      <div class="tools"><input class="search" id="search" type="search" placeholder="Search projects" aria-label="Search projects"><span class="count" id="count"></span></div>
+      <div class="chips" id="chips"></div>
+      <p class="small" style="margin:0 0 12px">Sites tagged <b>Maintained &amp; SEO</b> were built by others. I manage them, make major updates and do SEO internal linking.</p>
+      <ul class="list" id="list"></ul>
+    </section>
+
+    <section>
+      <h2>Personal projects</h2>
+      <ul class="plist">
+        <li><b>Health Insurance System:</b> web application for managing health insurance accounts, with services such as online booking.</li>
+        <li><b>Weather Journal app:</b> asynchronous weather app using the OpenWeatherMap API and user data to update the UI dynamically.</li>
+        <li><b>Responsive designs (HTML5 &amp; CSS3):</b> <a href="https://nadeen99.github.io/HTML_CSS_DESIGN/" target="_blank" rel="noopener noreferrer">Animated template</a> · <a href="https://nadeen99.github.io/Kasper_Template/" target="_blank" rel="noopener noreferrer">Kasper</a> · <a href="https://nadeen99.github.io/Html-and-CSS-Template-3/" target="_blank" rel="noopener noreferrer">LEON</a></li>
+        <li><b>Responsive landing page (JavaScript):</b> <a href="https://nadeen99.github.io/responsive-landing-page/" target="_blank" rel="noopener noreferrer">view on GitHub Pages</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>© <span id="y"></span> Nadeen Mahmoud Nasr El-Deen</footer>
+</div>
+
+<script>
+// Edit only this block. To add a project, copy one line and change it.
+// kind = filter category. hue = tile color (0-360).
+const projects = [
+  { name:"Al Fafdal Publishing House", kind:"E-commerce", desc:"Online bookstore for a publisher of KG1\u2013KG2 educational books (Arabic, English, math, phonics), with book bundles, discounts and cart.", url:"https://alafdalthebest.com/", hue:20 },
+  { name:"Kayan Medical Supplies", kind:"E-commerce", desc:"Store for medical devices, pharmacy supplies, scrubs and baby products with 100+ products, categories and offers.", url:"https://kayan-medical-supplies.com/", hue:175 },
+  { name:"Wamda Light", kind:"E-commerce", desc:"Arabic wholesale store for lighting and electrical supplies: LED lamps, wiring, switches and smart-home items, with a downloadable PDF catalog.", url:"https://wamdalight.com/", hue:45 },
+  { name:"Atlas American University", kind:"Corporate website", desc:"University site presenting BBA, MBA and DBA programs, accreditations, testimonials, blog and an enquiry form.", url:"https://atlasuniversity.us/", hue:225 },
+  { name:"Innovation Gate", kind:"Corporate website", desc:"Education consultancy site covering university registration services, programs, events, global partners, blog and shop.", url:"https://innovation-gate.ae/", hue:205 },
+  { name:"Shift Up Solutions", kind:"Corporate website", desc:"Software company site for LMS, web, mobile and ERP solutions, with a case study, pricing tiers and a lead form.", url:"https://shiftup-solutions.com/", hue:265 },
+  { name:"Galleria Real Estate", kind:"Corporate website", desc:"Real-estate marketing site for the UAE market, showing featured projects and booking forms.", url:"https://galleriarealestateae.com/", hue:190 },
+  { name:"HIR-Dezign", kind:"Corporate website", desc:"Interior design and contracting company site with filterable portfolio (residential, commercial, administrative), services and contact.", url:"https://hirdezign.com/", hue:30 },
+  { name:"Umbrella Agency", kind:"Agency website", desc:"Bilingual (EN/AR) one-page site for a 360\u00b0 marketing and business growth agency.", url:"https://umbrella-co.org/", hue:250 },
+  { name:"Brand Lift Kuwait", kind:"Agency website", desc:"Arabic digital marketing agency site with services, clients, work gallery with category filters, and a blog.", url:"https://brandliftkw.com/", hue:340 },
+  { name:"Brand Shift", kind:"Agency website", desc:"Main agency site with services, portfolio, pricing, blog and careers pages.", url:"https://brandshift.org/", hue:10 },
+  { name:"Brand Shift (creative page)", kind:"Agency website", desc:"Storytelling-style brand page for the agency with a creative, text-led presentation.", url:"https://bsh.brandshift.org/", hue:290 },
+  { name:"Al Masa Farm (EN)", kind:"Landing page", desc:"English link-in-bio style page for an agricultural fertilizer brand, gathering location, social profiles, WhatsApp and technical support contacts.", url:"https://almasa.farm/", hue:130 },
+  { name:"Spin to Win", kind:"Landing page", desc:"Promotional spin-the-wheel page built for Innovation Gate campaigns.", url:"https://spin2win.innovation-gate.ae/", hue:320 },
+  { name:"Brand Shift Apply", kind:"Landing page", desc:"Arabic landing page for client acquisition, with services, portfolio and a detailed project enquiry form.", url:"https://apply.brandshift.org/", hue:5 },
+  { name:"Brian Tracy Co-Author", kind:"Landing page", desc:"Arabic campaign page inviting entrepreneurs to apply to co-author a book, with benefits, audience and application link.", url:"https://briantracy.ceo4edu.net/", hue:275 },
+  { name:"Bit W Byte", kind:"Corporate website", desc:"Bilingual (Arabic/English) website for a kids’ coding academy (ages 6–16): about the company, learning roadmap, pricing plans, parent feedback, careers and contact pages, and registration forms for students.", url:"https://bitwbyte.com/", hue:155 },
+  { name:"Next Shift", kind:"Corporate website", desc:"Company website for Next Shift, an education and marketing hub, with an application page and a blog.", url:"https://nextshift.org/", hue:100 },
+  { name:"CEO Gate", kind:"E-learning (LMS)", desc:"Online learning platform with course catalog by category, instructors, webinars, pricing, cart and student accounts.", url:"https://ceogate.ceo4edu.net/", hue:215 },
+  { name:"Next Shift Free Courses", kind:"Blog / Content", desc:"Content hub for free marketing and branding courses and articles in Arabic and English.", url:"https://freecourses.nextshift.org/", hue:85 },
+  { name:"Brand Shift Blog", kind:"Blog / Content", desc:"Multilingual blog gateway that sends readers to the Arabic or English editions.", url:"https://blog.brandshift.org/", hue:195 },
+  { name:"Al Masa Farm (AR)", kind:"E-commerce", desc:"Full Arabic website and store for a fertilizer and plant-nutrition brand: product catalog by category, shop, wishlist and compare, about and contact pages, and technical consultation requests.", url:"https://ar.almasa.farm/", hue:135 },
+  { name:"Gem Explore Egypt", kind:"Tourism website", desc:"Egypt tour operator website with destinations, day tours, Nile cruises and packages, a multi-currency booking cart, blog and contact pages.", url:"https://gemexploregypt.com/", hue:35 },
+  { name:"Pyramids Spiritual Gate", kind:"Tourism website", desc:"Boutique hotel website near the Pyramids with room categories, a booking search form, restaurant, wellness and contact pages.", url:"https://pyramidsspiritualgate.com/", hue:260 },
+  { name:"Voyage On The Spot", kind:"Maintained & SEO", desc:"Private Egypt tours operator: day, half-day and night tours, multi-day packages (Christmas, Easter, Nile cruise), destination pages, a 2-step “plan my trip” form, Tripadvisor reviews and a multilingual blog.", url:"https://voyageonthespot.com/", hue:60 },
+  { name:"The Holiday Escape", kind:"Maintained & SEO", desc:"Egypt tour operator with destination and package listings, Nile cruises, a tailor-made package page, multi-currency pricing, guest accounts and online booking.", url:"https://theholidayescape.com/", hue:75 },
+  { name:"Egypt Vacation Tours", kind:"Maintained & SEO", desc:"Egypt tour operator with day tours, packages, Nile cruises, shore excursions, airport transfers and special-permit tours, plus an inquiry form, FAQs and a blog.", url:"https://egyptvacationtours.com/", hue:90 },
+  { name:"Egypt Time Tours", kind:"Maintained & SEO", desc:"Tour site for Egypt and nearby destinations (Jordan, Dubai, Turkey, Morocco, Oman) with day tours, packages, Nile cruises, travel deals, a quote form and a blog.", url:"https://www.egypttimetours.com/", hue:105 },
+  { name:"Egypt Time Travel", kind:"Maintained & SEO", desc:"Licensed Egyptian tour operator (since 2001) with packages, day tours, Nile cruises, shore excursions, transfers, tailor-made trips, Tripadvisor reviews and a large SEO blog.", url:"https://egypttimetravel.com/", hue:120 },
+  { name:"Touring in Egypt", kind:"Maintained & SEO", desc:"Egypt vacation-package brand run by Egypt Time Travel: packages, day tours, shore excursions, tailor-made holidays, multi-currency pricing and a travel blog.", url:"https://touringinegypt.com/", hue:140 },
+  { name:"Al Fayed Egypt Tours", kind:"Maintained & SEO", desc:"Tour site with search for hotels, tours, cars and cruises, tour listings with cart and user accounts, and about and contact pages.", url:"https://alfayedegypttours.com/", hue:160 },
+  { name:"Pharaohs Land Tours", kind:"Maintained & SEO", desc:"Private Egypt tours site with destination pages, multi-day packages (luxury, Christmas, Easter), popular tours, guest accounts, online booking and a blog.", url:"https://pharaohslandtours.com/", hue:180 },
+  { name:"The Aqua Tours", kind:"Maintained & SEO", desc:"Egypt tour operator site with packages, Nile cruises, day tours, transfers, a tailor-your-tour form, FAQ and a blog.", url:"https://theaquatours.com/", hue:200 }
+];
+const skills = ["HTML5","CSS3","JavaScript","Angular","Laravel","PHP","WordPress","OOP","C++","Databases","Algorithms","Data Structures"];
+
+const list = document.getElementById("list");
+const chipsEl = document.getElementById("chips");
+const search = document.getElementById("search");
+const countEl = document.getElementById("count");
+let active = "All";
+["All", ...new Set(projects.map(p=>p.kind))].forEach(k=>{
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "chip"; b.textContent = k;
+  b.onclick = ()=>{ active = k; render(); };
+  chipsEl.append(b);
+});
+function render(){
+  const q = search.value.trim().toLowerCase();
+  chipsEl.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed", String(b.textContent === active)));
+  list.textContent = "";
+  const shown = projects.filter(p=>(active === "All" || p.kind === active) && (!q || (p.name+" "+p.kind+" "+p.desc).toLowerCase().includes(q)));
+  shown.forEach(p=>{
+    const li = document.createElement("li"); li.className = "item";
+    const t = document.createElement("div"); t.className = "tile"; t.textContent = p.name.trim().charAt(0).toUpperCase(); t.style.setProperty("--h", p.hue || 225);
+    const h = document.createElement("h3"); h.textContent = p.name;
+    const s = document.createElement("small"); s.textContent = p.kind; h.append(s);
+    const d = document.createElement("p"); d.textContent = p.desc;
+    const a = document.createElement("a");
+    a.className = "go"; a.textContent = "Visit site"; a.href = p.url;
+    a.target = "_blank"; a.rel = "noopener noreferrer nofollow"; a.referrerPolicy = "no-referrer";
+    li.append(t,h,a,d);
+    list.append(li);
+  });
+  if(!shown.length){ const e = document.createElement("li"); e.className = "empty"; e.textContent = "No projects match. Try another search or category."; list.append(e); }
+  countEl.textContent = shown.length + " of " + projects.length + " projects";
+}
+search.addEventListener("input", render);
+render();
+const sk = document.getElementById("skills");
+skills.forEach(s=>{const e=document.createElement("span");e.textContent=s;sk.append(e)});
+document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
